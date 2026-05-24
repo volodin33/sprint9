@@ -1,2 +1,12 @@
 /postgres-keycloak-data
 2024__yandex-architecture-sso.code-workspace
+
+# C# build artifacts
+**/bin/
+**/obj/
+
+# IDE
+**/.idea/
+
+# Docs
+docs/

@@ -1,0 +1,42 @@
+[
+  {
+    "name": "email",
+    "identityProviderMapper": "github-user-attribute-mapper",
+    "identityProviderAlias": "yandex",
+    "config": {
+      "syncMode": "INHERIT",
+      "attribute": "default_email",
+      "userAttribute": "email"
+    }
+  },
+  {
+    "name": "username",
+    "identityProviderMapper": "github-user-attribute-mapper",
+    "identityProviderAlias": "yandex",
+    "config": {
+      "syncMode": "INHERIT",
+      "attribute": "login",
+      "userAttribute": "username"
+    }
+  },
+  {
+    "name": "firstName",
+    "identityProviderMapper": "github-user-attribute-mapper",
+    "identityProviderAlias": "yandex",
+    "config": {
+      "syncMode": "INHERIT",
+      "attribute": "first_name",
+      "userAttribute": "firstName"
+    }
+  },
+  {
+    "name": "lastName",
+    "identityProviderMapper": "github-user-attribute-mapper",
+    "identityProviderAlias": "yandex",
+    "config": {
+      "syncMode": "INHERIT",
+      "attribute": "last_name",
+      "userAttribute": "lastName"
+    }
+  }
+]
