@@ -1,0 +1,17 @@
+{
+  "alias": "yandex",
+  "displayName": "Яндекс ID",
+  "providerId": "yandex",
+  "enabled": true,
+  "trustEmail": true,
+  "storeToken": true,
+  "addReadTokenRoleOnCreate": true,
+  "firstBrokerLoginFlowAlias": "first broker login",
+  "config": {
+    "clientId": "23d74b6e20064c2589e96484644168f6",
+    "clientSecret": "b1c6b9c2fb664c089d0a36dcc1b26af7",
+    "defaultScope": "login:email login:info",
+    "syncMode": "IMPORT",
+    "hideOnLoginPage": "false"
+  }
+}
